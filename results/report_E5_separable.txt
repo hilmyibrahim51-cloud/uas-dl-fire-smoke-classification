@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        Fire     0.9526    0.8735    0.9113       253
+      Normal     0.8691    0.9447    0.9053       253
+       Smoke     0.9881    0.9842    0.9861       253
+
+    accuracy                         0.9341       759
+   macro avg     0.9366    0.9341    0.9343       759
+weighted avg     0.9366    0.9341    0.9343       759

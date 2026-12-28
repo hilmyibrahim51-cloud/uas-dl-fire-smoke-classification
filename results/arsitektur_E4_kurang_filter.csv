@@ -1,0 +1,10 @@
+layer,output,aktivasi,parameter
+Conv2D,"(None, 128, 128, 16)",relu,448
+MaxPooling2D,"(None, 64, 64, 16)",-,0
+Conv2D,"(None, 64, 64, 32)",relu,4640
+MaxPooling2D,"(None, 32, 32, 32)",-,0
+Conv2D,"(None, 32, 32, 64)",relu,18496
+MaxPooling2D,"(None, 16, 16, 64)",-,0
+GlobalAveragePooling2D,"(None, 64)",-,0
+Dense,"(None, 128)",relu,8320
+Dense,"(None, 3)",softmax,387

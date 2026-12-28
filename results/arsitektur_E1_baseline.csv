@@ -1,0 +1,4 @@
+layer,output,aktivasi,parameter
+Flatten,"(None, 49152)",-,0
+Dense,"(None, 32)",relu,1572896
+Dense,"(None, 3)",softmax,99

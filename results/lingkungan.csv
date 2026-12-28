@@ -1,0 +1,12 @@
+python,3.13.18
+tensorflow,2.22.0
+numpy,2.4.6
+datasets,5.0.1
+scikit-learn,1.6.1
+gpu,"[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+platform,Linux-6.6.159+-x86_64-with-glibc2.39
+seed,42
+img_size,128
+batch_size,32
+epochs,10
+patience,3
